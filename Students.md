@@ -10,7 +10,6 @@
 | 1. Artuza, Janbert | [@janbertartuza23](https://github.com/janbertartuza23) | [@artuzajanbert](https://facebook.com/artuzajanbert) |
 | 1. Berce, Ruth | [@maruthberce20](https://github.com/maruthberce20) | [@100008426380954](https://facebook.com/profile.php?id=100008426380954) |
 | 1. Boado, Jerome | [@BoadoJEROME](https://github.com/BoadoJEROME) | [@traxex0123](https://facebook.com/traxex0123) |
-| 1. Bonilla, Raymart | [@mattSandoval](https://github.com/mattSandoval) | [@raymart.bonilla.5](https://www.facebook.com/raymart.bonilla.5) |
 | 1. Briones, Ysrael | [@bibleaffliction11](https://github.com/bibleaffliction11) | [@YsraeL.o2](https://facebook.com/YsraeL.o2) |
 | 1. Cabangon, Karl | [@cabangonkulas](https://github.com/cabangonkulas) | [@karl.cabangon.1](https://facebook.com/karl.cabangon.1) |
 | 1. Casipagan, Brigette | [@xxbrigettexx](https://github.com/xxbrigettexx) | [@Senseibrigette](https://facebook.com/Senseibrigette) |
