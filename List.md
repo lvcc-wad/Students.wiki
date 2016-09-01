@@ -13,7 +13,7 @@
 | 1. Briones, Ysrael | [@bibleaffliction11](https://github.com/bibleaffliction11) | [@YsraeL.o2](https://facebook.com/YsraeL.o2) |
 | 1. Cabangon, Karl | [@cabangonkulas](https://github.com/cabangonkulas) | [@karl.cabangon.1](https://facebook.com/karl.cabangon.1) |
 | 1. Casipagan, Brigette | [@xxbrigettexx](https://github.com/xxbrigettexx) | [@Senseibrigette](https://facebook.com/Senseibrigette) |
-| 1. De Guzman, Reinerio | [@reinerio](https://github.com/reinerio) | [@reinerio.deguzman1](https://facebook.com/reinerio.deguzman1) |
+| 1. De Guzman, Reinerio | [@reineriodeguzman](https://github.com/reineriodeguzman) | [@reinerio.deguzman1](https://facebook.com/reinerio.deguzman1) |
 | 1. Del Rosario, Dave | [@dabe2106](https://github.com/dabe2106) | [@dave.l.delrosario.9](https://facebook.com/dave.l.delrosario.9) |
 | 1. Diverson, Christian | [@christiandiverson](https://github.com/christiandiverson) | [@enixer](https://facebook.com/enixer) |
 | 1. Enriquez, Jessa | [@Isang11jessa](https://github.com/Isang11jessa) | [@jessal.enriquez](https://facebook.com/jessal.enriquez) |
